@@ -39,22 +39,22 @@ const features = [
 
 const testimonials = [
   {
-    name: "Rohan Kumar",
+    name: "Priya Sharma",
     role: "Investor",
     text: "This platform helped me understand my investments better than any financial advisor before.",
   },
   {
-    name: "Aman Singh",
+    name: "Rahul Mehta",
     role: "Entrepreneur",
     text: "The real-time insights are incredible. I can see trends forming before they become obvious to others.",
   },
   {
-    name: "Jayantilal",
+    name: "Neha Reddy",
     role: "Banking Professional",
-    text: "The AI explanations are so intuitive — it’s like having a financial expert available 24/7.",
+    text: "The AI explanations are so intuitive — it's like having a financial expert available 24/7.",
   },
   {
-    name: "Mahesh Patel",
+    name: "Vikram Singh",
     role: "Data Analyst",
     text: "Super clean interface and reliable predictions. Perfect balance between design and intelligence.",
   },
@@ -205,12 +205,14 @@ export function WhyChooseUsSection() {
                           </div>
                           <div className="ml-2">
                             <h3 className="font-semibold text-white text-lg">
-                              Andrei Popescu
+                              {t.name}
                             </h3>
                             <div className="flex justify-between mt-2 mb-2">
-                              <p className="text-sm pt-1 text-white">28 ani</p>
+                              <p className="text-sm pt-1 text-white">
+                                {i === 0 ? "32 years" : i === 1 ? "35 years" : i === 2 ? "29 years" : "41 years"}
+                              </p>
                               <span className="border border-[#f39c12] bg-gradient-to-br from-[#f39c12]/20 to-[#f8eb4c]/10 text-white px-3 py-1 rounded-full text-xs font-medium">
-                                Agresiv
+                                {i === 0 ? "Aggressive" : i === 1 ? "Moderate" : i === 2 ? "Conservative" : "Balanced"}
                               </span>
                             </div>
                           </div>
@@ -221,19 +223,19 @@ export function WhyChooseUsSection() {
                         <div className="flex items-center gap-2">
                           <TrendingUp size={16} className="text-white" />
                           <span className="text-white">
-                            Venit lunar: 8.500 RON
+                            Monthly Income: ₹{i === 0 ? "85,000" : i === 1 ? "1,20,000" : i === 2 ? "65,000" : "95,000"}
                           </span>
                         </div>
                         <div className="flex items-center gap-2">
                           <Award size={16} className="text-white" />
                           <span className="text-white">
-                            Capital: 45.000 RON
+                            Capital: ₹{i === 0 ? "4,50,000" : i === 1 ? "8,00,000" : i === 2 ? "3,20,000" : "5,50,000"}
                           </span>
                         </div>
                         <div className="flex items-center gap-2">
                           <Home size={16} className="text-white" />
                           <span className="text-white">
-                            Proprietate: 350.000 RON
+                            Property: ₹{i === 0 ? "35,00,000" : i === 1 ? "50,00,000" : i === 2 ? "28,00,000" : "42,00,000"}
                           </span>
                         </div>
                       </div>
@@ -241,12 +243,14 @@ export function WhyChooseUsSection() {
 
                     <div className="mt-4 pt-3 border-t border-[#fbe304] text-sm text-white">
                       <p>
-                        Scor credit:{" "}
+                        Credit Score:{" "}
                         <span className="font-semibold text-[#fbe304]">
-                          720
+                          {i === 0 ? "785" : i === 1 ? "812" : i === 2 ? "758" : "795"}
                         </span>
                       </p>
-                      <p className="mt-1">Creștere rapidă capital</p>
+                      <p className="mt-1">
+                        {i === 0 ? "High growth potential" : i === 1 ? "Balanced portfolio" : i === 2 ? "Stable returns" : "Wealth accumulation"}
+                      </p>
                     </div>
                   </div>
 
@@ -258,9 +262,11 @@ export function WhyChooseUsSection() {
                           #1
                         </div>
                         <div>
-                          <h3 className="text-lg font-bold text-white">NVDA</h3>
+                          <h3 className="text-lg font-bold text-white">
+                            {i === 0 ? "RELIANCE" : i === 1 ? "TATA MOTORS" : i === 2 ? "HDFC BANK" : "INFY"}
+                          </h3>
                           <p className="text-sm text-white">
-                            NVIDIA Corporation
+                            {i === 0 ? "Reliance Industries Ltd." : i === 1 ? "Tata Motors Ltd." : i === 2 ? "HDFC Bank Ltd." : "Infosys Ltd."}
                           </p>
                         </div>
                       </div>
@@ -268,17 +274,22 @@ export function WhyChooseUsSection() {
                       <div className="text-right">
                         <div className="flex items-center gap-1 text-[#f4d03f] font-bold text-lg">
                           <TrendingUp size={18} />
-                          100%
+                          {i === 0 ? "100%" : i === 1 ? "92%" : i === 2 ? "88%" : "95%"}
                         </div>
                         <p className="text-xs text-white font-medium">
-                          Scor potrivire
+                          Match Score
                         </p>
                       </div>
                     </div>
 
                     <p className="text-sm text-white mb-4 font-medium">
-                      Profil tânăr cu orizont de investiție lung. NVDA oferă
-                      potențial de creștere de 31.4%.
+                      {i === 0 
+                        ? "Young investor with long-term horizon. Reliance offers strong growth potential in retail & digital sectors." 
+                        : i === 1 
+                        ? "Moderate risk profile. Tata Motors shows promising recovery with EV leadership." 
+                        : i === 2 
+                        ? "Conservative approach. HDFC Bank provides stable returns with consistent dividend payouts."
+                        : "Balanced investor. Infosys offers steady growth with strong fundamentals and IT sector leadership."}
                     </p>
 
                     <div className="grid grid-cols-2 gap-4 mb-4">
@@ -286,13 +297,13 @@ export function WhyChooseUsSection() {
                         <div className="absolute inset-0 bg-gradient-to-br from-[#fbe304]/20 to-[#f8eb4c]/10 opacity-60 rounded-lg pointer-events-none" />
                         <div className="relative z-10">
                           <p className="text-xs text-white font-semibold mb-1">
-                            Sumă Recomandată
+                            Recommended Amount
                           </p>
                           <p className="font-bold text-white text-lg">
-                            $909.09
+                            ₹{i === 0 ? "75,000" : i === 1 ? "50,000" : i === 2 ? "35,000" : "60,000"}
                           </p>
                           <p className="text-xs text-white font-medium">
-                            4500 RON
+                            {i === 0 ? "₹75,000" : i === 1 ? "₹50,000" : i === 2 ? "₹35,000" : "₹60,000"}
                           </p>
                         </div>
                       </div>
@@ -301,13 +312,13 @@ export function WhyChooseUsSection() {
                         <div className="absolute inset-0 bg-gradient-to-br from-[#f39c12]/20 to-[#f8eb4c]/10 opacity-60 rounded-lg pointer-events-none" />
                         <div className="relative z-10">
                           <p className="text-xs text-white font-semibold mb-1">
-                            Return Estimat
+                            Estimated Return
                           </p>
                           <p className="font-bold text-[#f39c12] text-lg">
-                            +31.4%
+                            +{i === 0 ? "28.5%" : i === 1 ? "24.3%" : i === 2 ? "18.7%" : "22.4%"}
                           </p>
                           <p className="text-xs text-white font-medium">
-                            în 12 luni
+                            in 12 months
                           </p>
                         </div>
                       </div>
@@ -315,7 +326,7 @@ export function WhyChooseUsSection() {
 
                     <div className="mt-4 flex items-center gap-2 text-xs text-white">
                       <AlertCircle size={14} />
-                      <span>Risc: 65 | Volatilitate: 42.8</span>
+                      <span>Risk: {i === 0 ? "72" : i === 1 ? "58" : i === 2 ? "45" : "62"} | Volatility: {i === 0 ? "48.5" : i === 1 ? "38.2" : i === 2 ? "28.9" : "42.3"}</span>
                     </div>
                   </div>
                 </div>
