@@ -39,22 +39,22 @@ const features = [
 
 const testimonials = [
   {
-    name: "Maria Popescu",
+    name: "Rohan Kumar",
     role: "Investor",
     text: "This platform helped me understand my investments better than any financial advisor before.",
   },
   {
-    name: "Andrei Ionescu",
+    name: "Aman Singh",
     role: "Entrepreneur",
     text: "The real-time insights are incredible. I can see trends forming before they become obvious to others.",
   },
   {
-    name: "Elena Radu",
+    name: "Jayantilal",
     role: "Banking Professional",
     text: "The AI explanations are so intuitive — it’s like having a financial expert available 24/7.",
   },
   {
-    name: "Mihai Georgescu",
+    name: "Mahesh Patel",
     role: "Data Analyst",
     text: "Super clean interface and reliable predictions. Perfect balance between design and intelligence.",
   },
